@@ -1,0 +1,15 @@
+# Local environment and caches
+hw1/.venv/
+.venv/
+**/__pycache__/
+*.pyc
+**/.ipynb_checkpoints/
+
+# Regenerable experiment artifacts
+hw1/experiments/checkpoints/
+hw1/experiments/plots/
+hw1/technical_report_figures/
+hw1/report_figures/
+
+# Course handout
+nlp243_hw1_instructions.pdf
